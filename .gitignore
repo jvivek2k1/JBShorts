@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+*.srt
+.streamlit/secrets.toml
+
+# Large local media samples (exceed GitHub's 100MB limit)
+Source/
+*.mp4
+*.mov
+*.mkv
+*.webm
